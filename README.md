@@ -93,7 +93,7 @@ src/
 
 ## Deployment
 
-The application is deployed on Netlify and can be accessed at: [Your Deployment URL]
+The application is deployed on Netlify and can be accessed at: [https://jyothyproject.netlify.app/]
 
 ## Future Enhancements
 
